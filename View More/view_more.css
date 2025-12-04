@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#container {
+  padding: 0 180px;
+}
+
+#container-box {
+  height: 350px;
+  padding: 20px;
+  box-shadow: 0px 0px 10px 1px rgb(143, 142, 142);
+  border-radius: 6px;
+  margin-bottom: 30px;
+  margin-top: 8px;
+  /* background-color: aqua; */
+}
+
+#customer + hr {
+  border: none;
+  height: 2px; /* thickness */
+  margin: 6px 0; /* vertical spacing */
+  background: rgb(92, 91, 91);
+}
+
+#card-content {
+  display: flex;
+  column-gap: 20px;
+}
+
+.m-bottom {
+  margin-bottom: 8px;
+}
+
+#btn-actions {
+  margin-top: 15px;
+}
+
+#btn-actions .btn {
+  border: none;
+  outline: none;
+  height: 26px;
+  width: 100px;
+  border-radius: 5px;
+  margin-right: 4px;
+  cursor: pointer;
+}
+
+#btn-actions .cart_btn {
+  background-color: orange;
+  color: white;
+}
+
+#btn-actions .back_btn {
+  background-color: rgb(189, 189, 189);
+}
+
+#img-tag {
+  box-shadow: 0px 0px 10px 1px rgb(143, 142, 142);
+  border-radius: 6px;
+}
+
+/* Feedback Section */
+
+#feedback {
+  height: 340px;
+  /* background-color: aqua; */
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px 1px rgb(177, 176, 176);
+}
+
+.review-content {
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.review-content .heart {
+  margin-bottom: 4px;
+}
